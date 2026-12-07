@@ -1,5 +1,13 @@
 # OneLap到多平台数据同步工具
 
+## 📺 视频教程
+
+不会用？先看这个不到 3 分钟的视频：从下载、填配置到第一次同步，再到 Strava 授权和 Docker 部署。视频里的账号密码都是打码的演示值。
+
+[![SyncOnelapToXoss 使用教程（点击播放）](docs/tutorial-poster.jpg)](http://matrixpig.top/#tutorial)
+
+点击上图在网页中播放，或 [下载视频文件](docs/tutorial.mp4)（MP4，6.6 MB）。
+
 ## 🎯 功能概述
 
 从 OneLap (顽鹿) 平台下载运动数据，同步到多个平台：
@@ -120,6 +128,8 @@ python3 SyncOnelapToXoss.py
 ## 📖 使用指南
 
 ### 1. 快速开始 (Windows 用户)
+
+> 第一次用建议先看上面的 [视频教程](#-视频教程)。
 
 如果您下载的是 Windows 打包版本 (`.zip`)：
 
