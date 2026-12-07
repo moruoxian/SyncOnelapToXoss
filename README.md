@@ -4,9 +4,9 @@
 
 不会用？先看这个不到 3 分钟的视频：从下载、填配置到第一次同步，再到 Strava 授权和 Docker 部署。视频里的账号密码都是打码的演示值。
 
-[![SyncOnelapToXoss 使用教程（点击播放）](docs/tutorial-poster.jpg)](http://matrixpig.top/#tutorial)
+[![SyncOnelapToXoss 使用教程预览，点击观看完整视频](docs/tutorial-preview.gif)](http://matrixpig.top/#tutorial)
 
-点击上图在网页中播放，或 [下载视频文件](docs/tutorial.mp4)（MP4，6.6 MB）。
+上面是无声的快速预览。点击它观看带配音的完整视频，或 [下载视频文件](docs/tutorial.mp4)（MP4，6.6 MB）。
 
 ## 🎯 功能概述
 
